@@ -1,9 +1,9 @@
 <div align="center">
 
   <!-- Cyber Terminal Framed Avatar -->
-  <a href="https://github.com/Karanjaian">
-    <img src="https://github.com/Karanjaian.png" width="130" height="130" style="border-radius: 16px; border: 2px solid #00FF9C;" alt="Ian Karanja (cyb3r_watch)" />
-  </a>
+ <p>
+  <img src="./avatar.svg" width="150" height="150" alt="Ian Karanja" />
+</p>
   <br>
   <sub><code>[ UID: 0xKARANJAIAN // STATUS: ONLINE ]</code></sub>
   <br><br>
