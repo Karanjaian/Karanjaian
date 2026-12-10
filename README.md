@@ -1,8 +1,9 @@
 <div align="center">
 
   <!-- Cyber Terminal Framed Avatar -->
- <p>
-  <img src="./avatar.svg" width="150" height="150" alt="Ian Karanja" />
+ <!-- Lines 4–6: Replace these lines -->
+<p>
+  <img src="https://github.com/Karanjaian.png" width="130" height="130" style="border-radius: 50%; border: 3px solid #00FF9C; box-shadow: 0 0 18px rgba(0, 255, 156, 0.45);" alt="Ian Karanja" />
 </p>
   <br>
   <sub><code>[ UID: 0xKARANJAIAN // STATUS: ONLINE ]</code></sub>
