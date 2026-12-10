@@ -1,116 +1,101 @@
-# 👋 Hi, I'm Ian Karanja
+<div align="center">
 
-### 🛡️ Cybersecurity Enthusiast | SOC Analyst | Penetration Tester | Computer Science Student
+  <!-- Animated Typing Header -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=root%40karanjaian:~%23+whoami;Ian+Karanja+%7C+Security+Researcher;Penetration+Tester+%26+CTF+Player;Community+Builder+%26+Full-Stack+Dev" alt="Typing SVG" />
+  </a>
 
-I'm a Computer Science student based in Nairobi, Kenya, passionate about cybersecurity, threat detection, penetration testing, cloud security, and AI-driven security solutions.
+  <p>
+    <strong>Breaking things ethically to build them stronger.</strong><br>
+    Focused on offensive security, vulnerability research, CTF challenges, and practical web engineering.
+  </p>
 
-My goal is to build a career in Security Operations (SOC), Threat Hunting, Cloud Security, and Cyber Defense while continuously developing hands-on skills through real-world labs, projects, and cybersecurity communities.
+  <!-- Social & Contact Badges (Update links as needed) -->
+  <p>
+    <a href="https://github.com/Karanjaian">
+      <img src="https://img.shields.io/badge/GitHub-Karanjaian-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+    <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://x.com/cyb3r_watch">
+      <img src="https://img.shields.io/badge/X-@cyb3r__watch-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+    </a>
+    <a href="mailto:YOUR-EMAIL@example.com">
+      <img src="https://img.shields.io/badge/Email-Contact_Me-00FF9C?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" />
+    </a>
+  </p>
 
----
-
-## 🚀 About Me
-
-- 🎓 BSc Computer Science Student at Zetech University
-- 🛡️ Cybersecurity Intern (Future Interns & Shadow Fox)
-- 👨‍💻 Lead, Zetech Cyber Security Club
-- 🔍 Passionate about Threat Hunting, Incident Response, and Ethical Hacking
-- ☁️ Currently exploring Cloud Security (AWS & Azure)
-- 🤖 Interested in AI-powered Cybersecurity Solutions
-- 🏴‍☠️ Active participant in Hack The Box, TryHackMe, and CTF Challenges
-
----
-
-## 🔭 Currently Working On
-
-- Security Operations Center (SOC) Skills
-- Threat Detection & Incident Response
-- Malware Analysis Fundamentals
-- Cloud Security (AWS & Azure)
-- Python Automation for Cybersecurity
-- Network Traffic Analysis & Threat Hunting
-
----
-
-## 🌱 Currently Learning
-
-- Ethical Hacking & Penetration Testing
-- Malware Analysis
-- Digital Forensics & Incident Response
-- Cloud Security Fundamentals
-- AI Applications in Cybersecurity
-- Advanced Networking for Security Professionals
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+### `> cat profile.yml`
 
-### Programming & Scripting
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-525252?style=for-the-badge)
-
-### Cybersecurity Tools
-![Nmap](https://img.shields.io/badge/Nmap-00457C?style=for-the-badge)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge)
-![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-
-### Cloud & Platforms
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+```yaml
+name: Ian Karanja (cyb3r_watch)
+location: Nairobi, Kenya
+focus:
+  - Offensive Security & Penetration Testing
+  - Capture The Flag (CTF) & Vulnerability Research
+  - Full-Stack Web Development & Security Automation
+leadership:
+  - Cybersecurity Consulting & Live Technical Demos
+  - CTF Team Lead & Community Event Organizer
+os_of_choice: Parrot Security OS
+```
 
 ---
 
-## 📂 Featured Projects
+### 🛠️ Security & Engineering Arsenal
 
-### 🔍 Python Network Scanner
-A Python-based network scanner that identifies active hosts and open ports across a target network, improving visibility into the attack surface.
+**Offensive Security & Pentesting**
+<p>
+  <img src="https://img.shields.io/badge/Parrot_OS-15E0ED?style=flat-square&logo=linux&logoColor=black" alt="Parrot OS" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logo=nmap&logoColor=white" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/OWASP_Top_10-000000?style=flat-square&logo=owasp&logoColor=white" alt="OWASP" />
+</p>
 
-### 📧 Phishing Email Header Analyzer
-A security tool that analyzes email headers for phishing indicators, SPF/DKIM/DMARC results, suspicious routing paths, and sender authenticity.
-
-### 🤖 AI + Cybersecurity
-Exploring how Artificial Intelligence can enhance threat detection, automated investigations, and SOC workflows.
-
-### 🏴‍☠️ CTF Write-Ups & Security Research
-Documenting methodologies, lessons learned, and technical walkthroughs from Hack The Box, TryHackMe, and Capture The Flag challenges.
-
----
-
-## 📜 Certifications
-
-- Cisco Ethical Hacker (Cyber Shujaa Programme)
-- Fortinet Certified – Threat Landscape
-- TryHackMe Pre-Security Path
-- Web Development & WordPress Certificate
-
----
-
-## 🎯 2026 Goals
-
-- Build cybersecurity automation tools
-- Publish CTF walkthroughs and research
-- Develop cloud security projects
-- Contribute to open-source security initiatives
-- Share cybersecurity learning resources
-- Grow into a Security Operations (SOC) and Cloud Security professional
+**Languages, Web & DevOps**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+</p>
 
 ---
 
-## 🤝 Connect With Me
+### 📌 Featured Work & Initiatives
 
-📧 **Email:** iankaranja13763@gmail.com
-
-📍 **Location:** Nairobi, Kenya
+| Project / Initiative | Description | Focus |
+| :--- | :--- | :--- |
+| **[ctf-writeups](https://github.com/Karanjaian/ctf-writeups)** | Detailed walkthroughs, exploit methodologies, and post-exploitation notes from CTF challenges and boot-to-root machines. | `Pentesting` `Writeups` |
+| **Zoro Cloud AI** | Cybersecurity consulting, penetration testing services, and security posture assessments. | `Consulting` `AppSec` |
+| **Zenin Clan (CTF Team)** | Leading and mentoring beginner-to-intermediate security learners through collaborative CTF practice. | `Mentorship` `CTFs` |
+| **Cyber Chief Circle** | Organizing community security sessions and live technical workshops (e.g., *Command Injection to Full Compromise*). | `Community` `Live Demos` |
 
 ---
 
-### 💡 Favorite Quote
+### 📊 GitHub Telemetry
 
-> "Security is not a product, but a process." – Bruce Schneier
+<div align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Karanjaian&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C" alt="Karanjaian's GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karanjaian&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF9C" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Karanjaian&theme=tokyonight&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C" alt="GitHub Streak" />
+</div>
+
+---
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Karanjaian&label=PROFILE+VIEWS&color=00ff9c&style=for-the-badge" alt="Profile Views" />
+</div>
