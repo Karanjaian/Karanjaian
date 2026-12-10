@@ -1,5 +1,13 @@
 <div align="center">
 
+  <!-- Cyber Terminal Framed Avatar -->
+  <a href="https://github.com/Karanjaian">
+    <img src="https://github.com/Karanjaian.png" width="130" height="130" style="border-radius: 16px; border: 2px solid #00FF9C;" alt="Ian Karanja (cyb3r_watch)" />
+  </a>
+  <br>
+  <sub><code>[ UID: 0xKARANJAIAN // STATUS: ONLINE ]</code></sub>
+  <br><br>
+
   <!-- Animated Typing Header -->
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=root%40karanjaian:~%23+whoami;Ian+Karanja+%7C+Security+Researcher;Penetration+Tester+%26+CTF+Player;Community+Builder+%26+Full-Stack+Dev" alt="Typing SVG" />
